@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T05:11:00.448226+05:30",
+  "lastUpdated": "2026-12-09T20:49:11.194777+05:30",
   "marketUpdate": "India 22K gold held steady today, with indicative prices near Rs. 11,995 per gram and unchanged from yesterday. Currency trends, international bullion cues, and local jewellery demand remained the main factors in trade sentiment.",
   "cities": {
     "chennai": {
@@ -163,22 +163,22 @@
         "22k": {
           "perGram": 12010,
           "per10g": 120100,
-          "change": 15
+          "change": 0
         },
         "24k": {
           "perGram": 12611,
           "per10g": 126110,
-          "change": 16
+          "change": 0
         },
         "18k": {
           "perGram": 9834,
           "per10g": 98335,
-          "change": 13
+          "change": 0
         },
         "silver": {
           "perGram": 240,
           "perKg": 239610,
-          "change": 1
+          "change": 0
         }
       },
       "monthlyTrend": {
@@ -318,22 +318,22 @@
         "22k": {
           "perGram": 12120,
           "per10g": 121200,
-          "change": 15
+          "change": 0
         },
         "24k": {
           "perGram": 12726,
           "per10g": 127260,
-          "change": 16
+          "change": 0
         },
         "18k": {
           "perGram": 9924,
           "per10g": 99236,
-          "change": 13
+          "change": 0
         },
         "silver": {
           "perGram": 242,
           "perKg": 241790,
-          "change": 1
+          "change": 0
         }
       },
       "monthlyTrend": {
@@ -473,22 +473,22 @@
         "22k": {
           "perGram": 12114,
           "per10g": 121140,
-          "change": 15
+          "change": 0
         },
         "24k": {
           "perGram": 12720,
           "per10g": 127200,
-          "change": 16
+          "change": 0
         },
         "18k": {
           "perGram": 9919,
           "per10g": 99187,
-          "change": 13
+          "change": 0
         },
         "silver": {
           "perGram": 242,
           "perKg": 241680,
-          "change": 1
+          "change": 0
         }
       },
       "monthlyTrend": {
