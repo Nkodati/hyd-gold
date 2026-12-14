@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-13T22:00:01.604537+05:30",
-  "marketUpdate": "India 22K gold moved higher today, with indicative prices near Rs. 11,865 per gram and up by Rs. 205 per gram from yesterday. Currency trends, international bullion cues, and local jewellery demand remained the main factors in trade sentiment.",
+  "lastUpdated": "2026-12-14T09:23:59.752352+05:30",
+  "marketUpdate": "India 22K gold held steady today, with indicative prices near Rs. 11,865 per gram and unchanged from yesterday. Currency trends, international bullion cues, and local jewellery demand remained the main factors in trade sentiment.",
   "cities": {
     "chennai": {
       "name": "Chennai",
@@ -28,7 +28,6 @@
       },
       "monthlyTrend": {
         "labels": [
-          "Nov 14",
           "Nov 15",
           "Nov 16",
           "Nov 17",
@@ -57,10 +56,10 @@
           "Dec 10",
           "Dec 11",
           "Dec 12",
-          "Dec 13"
+          "Dec 13",
+          "Dec 14"
         ],
         "22k": [
-          12815,
           12815,
           12815,
           12540,
@@ -89,10 +88,10 @@
           12025,
           12025,
           11660,
+          11865,
           11865
         ],
         "24k": [
-          13456,
           13456,
           13456,
           13167,
@@ -121,10 +120,10 @@
           12626,
           12626,
           12243,
+          12458,
           12458
         ],
         "18k": [
-          10493,
           10493,
           10493,
           10267,
@@ -153,6 +152,7 @@
           9846,
           9846,
           9547,
+          9715,
           9715
         ]
       }
@@ -183,7 +183,6 @@
       },
       "monthlyTrend": {
         "labels": [
-          "Nov 14",
           "Nov 15",
           "Nov 16",
           "Nov 17",
@@ -212,10 +211,10 @@
           "Dec 10",
           "Dec 11",
           "Dec 12",
-          "Dec 13"
+          "Dec 13",
+          "Dec 14"
         ],
         "22k": [
-          12815,
           12815,
           12815,
           12540,
@@ -244,10 +243,10 @@
           12025,
           12025,
           11660,
+          11865,
           11865
         ],
         "24k": [
-          13456,
           13456,
           13456,
           13167,
@@ -276,10 +275,10 @@
           12626,
           12626,
           12243,
+          12458,
           12458
         ],
         "18k": [
-          10493,
           10493,
           10493,
           10267,
@@ -308,6 +307,7 @@
           9846,
           9846,
           9547,
+          9715,
           9715
         ]
       }
@@ -338,7 +338,6 @@
       },
       "monthlyTrend": {
         "labels": [
-          "Nov 14",
           "Nov 15",
           "Nov 16",
           "Nov 17",
@@ -367,10 +366,10 @@
           "Dec 10",
           "Dec 11",
           "Dec 12",
-          "Dec 13"
+          "Dec 13",
+          "Dec 14"
         ],
         "22k": [
-          12925,
           12925,
           12925,
           12650,
@@ -399,10 +398,10 @@
           12135,
           12135,
           12135,
+          11975,
           11975
         ],
         "24k": [
-          13571,
           13571,
           13571,
           13283,
@@ -431,10 +430,10 @@
           12742,
           12742,
           12742,
+          12574,
           12574
         ],
         "18k": [
-          10583,
           10583,
           10583,
           10358,
@@ -463,6 +462,7 @@
           9936,
           9936,
           9936,
+          9805,
           9805
         ]
       }
@@ -493,7 +493,6 @@
       },
       "monthlyTrend": {
         "labels": [
-          "Nov 14",
           "Nov 15",
           "Nov 16",
           "Nov 17",
@@ -522,10 +521,10 @@
           "Dec 10",
           "Dec 11",
           "Dec 12",
-          "Dec 13"
+          "Dec 13",
+          "Dec 14"
         ],
         "22k": [
-          13119,
           13119,
           13119,
           12644,
@@ -554,10 +553,10 @@
           12129,
           12129,
           11764,
+          11969,
           11969
         ],
         "24k": [
-          13775,
           13775,
           13775,
           13276,
@@ -586,10 +585,10 @@
           12735,
           12735,
           12352,
+          12567,
           12567
         ],
         "18k": [
-          10742,
           10742,
           10742,
           10353,
@@ -618,6 +617,7 @@
           9931,
           9931,
           9632,
+          9800,
           9800
         ]
       }
