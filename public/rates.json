@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T14:09:41.524306+05:30",
+  "lastUpdated": "2026-12-18T23:16:55.996364+05:30",
   "marketUpdate": "India 22K gold eased today, with indicative prices near Rs. 11,700 per gram and down by Rs. 10 per gram from yesterday. Currency trends, international bullion cues, and local jewellery demand remained the main factors in trade sentiment.",
   "cities": {
     "chennai": {
@@ -8,22 +8,22 @@
         "22k": {
           "perGram": 11700,
           "per10g": 117000,
-          "change": -10
+          "change": 0
         },
         "24k": {
           "perGram": 12285,
           "per10g": 122850,
-          "change": -11
+          "change": 0
         },
         "18k": {
           "perGram": 9580,
           "per10g": 95797,
-          "change": -8
+          "change": 0
         },
         "silver": {
           "perGram": 233,
           "perKg": 233410,
-          "change": -1
+          "change": 0
         }
       },
       "monthlyTrend": {
@@ -163,22 +163,22 @@
         "22k": {
           "perGram": 11700,
           "per10g": 117000,
-          "change": -10
+          "change": 0
         },
         "24k": {
           "perGram": 12285,
           "per10g": 122850,
-          "change": -11
+          "change": 0
         },
         "18k": {
           "perGram": 9580,
           "per10g": 95797,
-          "change": -8
+          "change": 0
         },
         "silver": {
           "perGram": 233,
           "perKg": 233410,
-          "change": -1
+          "change": 0
         }
       },
       "monthlyTrend": {
@@ -318,17 +318,17 @@
         "22k": {
           "perGram": 11810,
           "per10g": 118100,
-          "change": -10
+          "change": 0
         },
         "24k": {
           "perGram": 12401,
           "per10g": 124010,
-          "change": -10
+          "change": 0
         },
         "18k": {
           "perGram": 9670,
           "per10g": 96698,
-          "change": -8
+          "change": 0
         },
         "silver": {
           "perGram": 236,
