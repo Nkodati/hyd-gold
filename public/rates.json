@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T13:53:10.494282+05:30",
+  "lastUpdated": "2026-12-19T22:43:30.107686+05:30",
   "marketUpdate": "India 22K gold eased today, with indicative prices near Rs. 11,675 per gram and down by Rs. 25 per gram from yesterday. Currency trends, international bullion cues, and local jewellery demand remained the main factors in trade sentiment.",
   "cities": {
     "chennai": {
@@ -8,17 +8,17 @@
         "22k": {
           "perGram": 11675,
           "per10g": 116750,
-          "change": -25
+          "change": 0
         },
         "24k": {
           "perGram": 12259,
           "per10g": 122590,
-          "change": -26
+          "change": 0
         },
         "18k": {
           "perGram": 9559,
           "per10g": 95592,
-          "change": -21
+          "change": 0
         },
         "silver": {
           "perGram": 233,
@@ -163,17 +163,17 @@
         "22k": {
           "perGram": 11675,
           "per10g": 116750,
-          "change": -25
+          "change": 0
         },
         "24k": {
           "perGram": 12259,
           "per10g": 122590,
-          "change": -26
+          "change": 0
         },
         "18k": {
           "perGram": 9559,
           "per10g": 95592,
-          "change": -21
+          "change": 0
         },
         "silver": {
           "perGram": 233,
@@ -318,22 +318,22 @@
         "22k": {
           "perGram": 11785,
           "per10g": 117850,
-          "change": -25
+          "change": 0
         },
         "24k": {
           "perGram": 12374,
           "per10g": 123740,
-          "change": -27
+          "change": 0
         },
         "18k": {
           "perGram": 9649,
           "per10g": 96493,
-          "change": -21
+          "change": 0
         },
         "silver": {
           "perGram": 235,
           "perKg": 235110,
-          "change": -1
+          "change": 0
         }
       },
       "monthlyTrend": {
@@ -473,22 +473,22 @@
         "22k": {
           "perGram": 11779,
           "per10g": 117790,
-          "change": -35
+          "change": 0
         },
         "24k": {
           "perGram": 12368,
           "per10g": 123680,
-          "change": -37
+          "change": 0
         },
         "18k": {
           "perGram": 9644,
           "per10g": 96444,
-          "change": -29
+          "change": 0
         },
         "silver": {
           "perGram": 235,
           "perKg": 234990,
-          "change": -1
+          "change": 0
         }
       },
       "monthlyTrend": {
