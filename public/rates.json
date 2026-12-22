@@ -1,34 +1,33 @@
 {
-  "lastUpdated": "2026-12-22T14:54:41.552920+05:30",
-  "marketUpdate": "India 22K gold eased today, with indicative prices near Rs. 11,645 per gram and down by Rs. 40 per gram from yesterday. Currency trends, international bullion cues, and local jewellery demand remained the main factors in trade sentiment.",
+  "lastUpdated": "2026-12-23T01:01:10.061436+05:30",
+  "marketUpdate": "India 22K gold eased today, with indicative prices near Rs. 11,540 per gram and down by Rs. 105 per gram from yesterday. Currency trends, international bullion cues, and local jewellery demand remained the main factors in trade sentiment.",
   "cities": {
     "chennai": {
       "name": "Chennai",
       "rates": {
         "22k": {
-          "perGram": 11645,
-          "per10g": 116450,
-          "change": 0
+          "perGram": 11540,
+          "per10g": 115400,
+          "change": -105
         },
         "24k": {
-          "perGram": 12227,
-          "per10g": 122270,
-          "change": 0
+          "perGram": 12117,
+          "per10g": 121170,
+          "change": -110
         },
         "18k": {
-          "perGram": 9535,
-          "per10g": 95347,
-          "change": 0
+          "perGram": 9449,
+          "per10g": 94487,
+          "change": -86
         },
         "silver": {
-          "perGram": 232,
-          "perKg": 232310,
-          "change": 0
+          "perGram": 230,
+          "perKg": 230220,
+          "change": -2
         }
       },
       "monthlyTrend": {
         "labels": [
-          "Nov 23",
           "Nov 24",
           "Nov 25",
           "Nov 26",
@@ -57,10 +56,10 @@
           "Dec 19",
           "Dec 20",
           "Dec 21",
-          "Dec 22"
+          "Dec 22",
+          "Dec 23"
         ],
         "22k": [
-          12215,
           12215,
           12215,
           11980,
@@ -89,10 +88,10 @@
           11675,
           11685,
           11685,
-          11645
+          11645,
+          11540
         ],
         "24k": [
-          12826,
           12826,
           12826,
           12579,
@@ -121,10 +120,10 @@
           12259,
           12269,
           12269,
-          12227
+          12227,
+          12117
         ],
         "18k": [
-          10001,
           10001,
           10001,
           9809,
@@ -153,7 +152,8 @@
           9559,
           9567,
           9567,
-          9535
+          9535,
+          9449
         ]
       }
     },
@@ -161,29 +161,28 @@
       "name": "Hyderabad",
       "rates": {
         "22k": {
-          "perGram": 11645,
-          "per10g": 116450,
-          "change": 0
+          "perGram": 11540,
+          "per10g": 115400,
+          "change": -105
         },
         "24k": {
-          "perGram": 12227,
-          "per10g": 122270,
-          "change": 0
+          "perGram": 12117,
+          "per10g": 121170,
+          "change": -110
         },
         "18k": {
-          "perGram": 9535,
-          "per10g": 95347,
-          "change": 0
+          "perGram": 9449,
+          "per10g": 94487,
+          "change": -86
         },
         "silver": {
-          "perGram": 232,
-          "perKg": 232310,
-          "change": 0
+          "perGram": 230,
+          "perKg": 230220,
+          "change": -2
         }
       },
       "monthlyTrend": {
         "labels": [
-          "Nov 23",
           "Nov 24",
           "Nov 25",
           "Nov 26",
@@ -212,10 +211,10 @@
           "Dec 19",
           "Dec 20",
           "Dec 21",
-          "Dec 22"
+          "Dec 22",
+          "Dec 23"
         ],
         "22k": [
-          12215,
           12215,
           12215,
           11980,
@@ -244,10 +243,10 @@
           11675,
           11685,
           11685,
-          11645
+          11645,
+          11540
         ],
         "24k": [
-          12826,
           12826,
           12826,
           12579,
@@ -276,10 +275,10 @@
           12259,
           12269,
           12269,
-          12227
+          12227,
+          12117
         ],
         "18k": [
-          10001,
           10001,
           10001,
           9809,
@@ -308,7 +307,8 @@
           9559,
           9567,
           9567,
-          9535
+          9535,
+          9449
         ]
       }
     },
@@ -316,29 +316,28 @@
       "name": "Bangalore",
       "rates": {
         "22k": {
-          "perGram": 11755,
-          "per10g": 117550,
-          "change": 0
+          "perGram": 11650,
+          "per10g": 116500,
+          "change": -105
         },
         "24k": {
-          "perGram": 12343,
-          "per10g": 123430,
-          "change": 0
+          "perGram": 12233,
+          "per10g": 122330,
+          "change": -110
         },
         "18k": {
-          "perGram": 9625,
-          "per10g": 96247,
-          "change": 0
+          "perGram": 9539,
+          "per10g": 95388,
+          "change": -86
         },
         "silver": {
-          "perGram": 235,
-          "perKg": 234520,
-          "change": 0
+          "perGram": 232,
+          "perKg": 232430,
+          "change": -3
         }
       },
       "monthlyTrend": {
         "labels": [
-          "Nov 23",
           "Nov 24",
           "Nov 25",
           "Nov 26",
@@ -367,10 +366,10 @@
           "Dec 19",
           "Dec 20",
           "Dec 21",
-          "Dec 22"
+          "Dec 22",
+          "Dec 23"
         ],
         "22k": [
-          12325,
           12325,
           12325,
           12090,
@@ -399,10 +398,10 @@
           11785,
           11795,
           11795,
-          11755
+          11755,
+          11650
         ],
         "24k": [
-          12941,
           12941,
           12941,
           12695,
@@ -431,10 +430,10 @@
           12374,
           12385,
           12385,
-          12343
+          12343,
+          12233
         ],
         "18k": [
-          10091,
           10091,
           10091,
           9899,
@@ -463,7 +462,8 @@
           9649,
           9657,
           9657,
-          9625
+          9625,
+          9539
         ]
       }
     },
@@ -471,29 +471,28 @@
       "name": "Ahmedabad",
       "rates": {
         "22k": {
-          "perGram": 11749,
-          "per10g": 117490,
-          "change": 0
+          "perGram": 11644,
+          "per10g": 116440,
+          "change": -105
         },
         "24k": {
-          "perGram": 12336,
-          "per10g": 123360,
-          "change": 0
+          "perGram": 12226,
+          "per10g": 122260,
+          "change": -110
         },
         "18k": {
-          "perGram": 9620,
-          "per10g": 96198,
-          "change": 0
+          "perGram": 9534,
+          "per10g": 95338,
+          "change": -86
         },
         "silver": {
-          "perGram": 234,
-          "perKg": 234380,
-          "change": 0
+          "perGram": 232,
+          "perKg": 232290,
+          "change": -2
         }
       },
       "monthlyTrend": {
         "labels": [
-          "Nov 23",
           "Nov 24",
           "Nov 25",
           "Nov 26",
@@ -522,10 +521,10 @@
           "Dec 19",
           "Dec 20",
           "Dec 21",
-          "Dec 22"
+          "Dec 22",
+          "Dec 23"
         ],
         "22k": [
-          12319,
           12319,
           12319,
           12084,
@@ -554,10 +553,10 @@
           11779,
           11789,
           11789,
-          11749
+          11749,
+          11644
         ],
         "24k": [
-          12935,
           12935,
           12935,
           12688,
@@ -586,10 +585,10 @@
           12368,
           12378,
           12378,
-          12336
+          12336,
+          12226
         ],
         "18k": [
-          10087,
           10087,
           10087,
           9894,
@@ -618,7 +617,8 @@
           9644,
           9653,
           9653,
-          9620
+          9620,
+          9534
         ]
       }
     }
