@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T00:33:37.355682+05:30",
+  "lastUpdated": "2026-12-25T14:52:05.195916+05:30",
   "marketUpdate": "India 22K gold moved higher today, with indicative prices near Rs. 11,640 per gram and up by Rs. 80 per gram from yesterday. Currency trends, international bullion cues, and local jewellery demand remained the main factors in trade sentiment.",
   "cities": {
     "chennai": {
@@ -8,22 +8,22 @@
         "22k": {
           "perGram": 11640,
           "per10g": 116400,
-          "change": 80
+          "change": 0
         },
         "24k": {
           "perGram": 12222,
           "per10g": 122220,
-          "change": 84
+          "change": 0
         },
         "18k": {
           "perGram": 9531,
           "per10g": 95306,
-          "change": 66
+          "change": 0
         },
         "silver": {
           "perGram": 232,
           "perKg": 232220,
-          "change": 1
+          "change": 0
         }
       },
       "monthlyTrend": {
@@ -163,22 +163,22 @@
         "22k": {
           "perGram": 11640,
           "per10g": 116400,
-          "change": 80
+          "change": 0
         },
         "24k": {
           "perGram": 12222,
           "per10g": 122220,
-          "change": 84
+          "change": 0
         },
         "18k": {
           "perGram": 9531,
           "per10g": 95306,
-          "change": 66
+          "change": 0
         },
         "silver": {
           "perGram": 232,
           "perKg": 232220,
-          "change": 1
+          "change": 0
         }
       },
       "monthlyTrend": {
@@ -318,22 +318,22 @@
         "22k": {
           "perGram": 11750,
           "per10g": 117500,
-          "change": 80
+          "change": 0
         },
         "24k": {
           "perGram": 12338,
           "per10g": 123380,
-          "change": 84
+          "change": 0
         },
         "18k": {
           "perGram": 9621,
           "per10g": 96206,
-          "change": 66
+          "change": 0
         },
         "silver": {
           "perGram": 234,
           "perKg": 234420,
-          "change": 1
+          "change": 0
         }
       },
       "monthlyTrend": {
@@ -471,24 +471,24 @@
       "name": "Ahmedabad",
       "rates": {
         "22k": {
-          "perGram": 11664,
-          "per10g": 116640,
-          "change": 0
+          "perGram": 11744,
+          "per10g": 117440,
+          "change": 80
         },
         "24k": {
-          "perGram": 12247,
-          "per10g": 122470,
-          "change": 0
+          "perGram": 12331,
+          "per10g": 123310,
+          "change": 84
         },
         "18k": {
-          "perGram": 9550,
-          "per10g": 95502,
-          "change": 0
+          "perGram": 9616,
+          "per10g": 96157,
+          "change": 66
         },
         "silver": {
-          "perGram": 233,
-          "perKg": 232690,
-          "change": 0
+          "perGram": 234,
+          "perKg": 234290,
+          "change": 1
         }
       },
       "monthlyTrend": {
@@ -554,7 +554,7 @@
           11749,
           11644,
           11664,
-          11664
+          11744
         ],
         "24k": [
           12688,
@@ -586,7 +586,7 @@
           12336,
           12226,
           12247,
-          12247
+          12331
         ],
         "18k": [
           9894,
@@ -618,7 +618,7 @@
           9620,
           9534,
           9550,
-          9550
+          9616
         ]
       }
     }
