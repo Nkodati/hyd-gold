@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T14:25:58.685843+05:30",
+  "lastUpdated": "2026-12-26T23:16:45.459425+05:30",
   "marketUpdate": "India 22K gold moved higher today, with indicative prices near Rs. 11,665 per gram and up by Rs. 25 per gram from yesterday. Currency trends, international bullion cues, and local jewellery demand remained the main factors in trade sentiment.",
   "cities": {
     "chennai": {
@@ -163,22 +163,22 @@
         "22k": {
           "perGram": 11665,
           "per10g": 116650,
-          "change": 25
+          "change": 0
         },
         "24k": {
           "perGram": 12248,
           "per10g": 122480,
-          "change": 26
+          "change": 0
         },
         "18k": {
           "perGram": 9551,
           "per10g": 95510,
-          "change": 20
+          "change": 0
         },
         "silver": {
           "perGram": 233,
           "perKg": 232710,
-          "change": 1
+          "change": 0
         }
       },
       "monthlyTrend": {
@@ -318,22 +318,22 @@
         "22k": {
           "perGram": 11775,
           "per10g": 117750,
-          "change": 25
+          "change": 0
         },
         "24k": {
           "perGram": 12364,
           "per10g": 123640,
-          "change": 26
+          "change": 0
         },
         "18k": {
           "perGram": 9641,
           "per10g": 96411,
-          "change": 20
+          "change": 0
         },
         "silver": {
           "perGram": 235,
           "perKg": 234920,
-          "change": 1
+          "change": 0
         }
       },
       "monthlyTrend": {
@@ -473,22 +473,22 @@
         "22k": {
           "perGram": 11769,
           "per10g": 117690,
-          "change": 25
+          "change": 0
         },
         "24k": {
           "perGram": 12357,
           "per10g": 123570,
-          "change": 26
+          "change": 0
         },
         "18k": {
           "perGram": 9636,
           "per10g": 96362,
-          "change": 20
+          "change": 0
         },
         "silver": {
           "perGram": 235,
           "perKg": 234780,
-          "change": 1
+          "change": 0
         }
       },
       "monthlyTrend": {
